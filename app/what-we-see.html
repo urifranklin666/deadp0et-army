@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>What we can and can’t see · deadp0et</title>
+<meta name="description" content="We run the server your messages pass through. We can see who talks to whom and when. We can’t read what anyone says or sends.">
+<meta name="theme-color" content="#08090a"><meta name="color-scheme" content="dark">
+<meta property="og:type" content="website"><meta property="og:site_name" content="deadp0et">
+<meta property="og:title" content="What we can and can’t see"><meta property="og:description" content="We run the server your messages pass through. We can see who talks to whom, and when. We can’t read what anyone says or sends.">
+<meta property="og:url" content="https://deadp0et.army/what-we-see"><meta property="og:image" content="https://deadp0et.army/share.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="The word deadp0et over woven carbon fibre, with a thread of red light running through it.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/icon.svg">
+<link rel="stylesheet" href="./src/see.css">
+</head>
+<body>
+<header class="top"><a class="home" href="/">deadp0et</a></header>
+<main>
+  <section class="lead">
+    <h1>What we can and can’t see</h1>
+    <p class="answer">We run the server your messages pass through. We can see who talks to whom, and when. We can’t read what anyone says or sends, and nobody else can either, unless they’re in the chat.</p>
+  </section>
+
+  <figure class="held" aria-labelledby="held-cap">
+    <figcaption id="held-cap">A message, exactly as our server holds it</figcaption>
+    <dl>
+      <div><dt>Chat</dt><dd>3f9a 07c1 e2b4 c21d</dd></div>
+      <div><dt>From</dt><dd>one of mara’s devices</dd></div>
+      <div><dt>Sent</dt><dd>14 December, 14:02</dd></div>
+      <div><dt>Size</dt><dd>under 1 KB</dd></div>
+      <div class="body"><dt>What it says</dt><dd><span class="sealed" aria-label="Unreadable: sealed on mara’s device">q8Vx2mR0+tLz9hWc4KQe7aNf1uYbG3sJpD6vXo5iEw/Hk8CrMn2TyZlU0gB4dFqa7SjOe9PxRt1Wm6VhLc3NzKu8YiGb5Ds2Ao0Jf4Qp/Xe7Rl9Tw1MkHvC6nBz3UyIg8Ea5Ws0Lr2Dt7Fo4Pj1Gx9Nq6Sc3Vm8Ku5Yh0Zb2Ri7Td4Ae1Xl9Mf6Wg3Jo8Cn5Up0Hk2Qs7Ev4By1Lz9</span></dd></div>
+    </dl>
+  </figure>
+
+  <section class="split">
+    <div class="cant">
+      <h2>We can’t see</h2>
+      <ul>
+        <li>Your messages, including replies, reactions and edits</li>
+        <li>Your photos, videos and voice messages</li>
+        <li>Group names and group pictures</li>
+        <li>Your password or your recovery code</li>
+        <li>The copy of your history that lets a new phone or laptop show your chats</li>
+      </ul>
+      <p>All of that is locked on your device before it leaves, with keys that only the devices in the chat have. We don’t have a key that opens it, so we can’t hand one over or lose one.</p>
+    </div>
+    <div class="can">
+      <h2>We can see</h2>
+      <ul>
+        <li>Your username and when you joined</li>
+        <li>Who you’ve connected with, who you’ve asked, and who you’ve blocked</li>
+        <li>Which chats you’re in, who else is in them, and who runs each group</li>
+        <li>When a message or file is sent, in which chat, from which device, and roughly how big it is</li>
+        <li>When your devices are connected, and how far each one has caught up in each chat</li>
+        <li>What kind of device and browser each one is, like “iPhone, Safari”</li>
+        <li>How much storage you’re using</li>
+        <li>Your internet address while you’re connected</li>
+      </ul>
+      <p>The server needs these to deliver messages to the right people. We don’t keep a log of your visits, and we don’t save your internet address. We only use it, in memory, to slow down anyone guessing passwords, and forget it within 15 minutes.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>When you show us something</h2>
+    <p>If you report someone, you choose which messages to include, and those reach us readable, with any photos, videos or voice messages you picked. We can’t see anything you didn’t include. We keep a report for 30 days after we close it, or for a year if we have to keep it for a legal reason. Reports are never copied into our backups.</p>
+  </section>
+
+  <section>
+    <h2>Who else is in the way</h2>
+    <p><b>Cloudflare</b> carries traffic to our server. It sees your internet address and the same timings and sizes we do, but not what’s inside.</p>
+    <p><b>The web version</b> is sent from our server each time you open it. That means you’re trusting us to send honest code. A dishonest server could send a version that leaks your messages, and you wouldn’t easily notice. An installed app doesn’t have this weakness, and we plan to make one.</p>
+    <p><b>The people in your chats</b> can screenshot or pass on what you send. Encryption can’t stop that.</p>
+  </section>
+
+  <section>
+    <h2>How long things stay</h2>
+    <ul class="plain">
+      <li>A sealed message stays on the server until every device in the chat has picked it up. A device that hasn’t checked in for 30 days stops holding things up. The newest 50 in each chat stay so a device can catch up.</li>
+      <li>Your sealed history copy stays until you leave the chat or delete your account.</li>
+      <li>A photo, video or voice message stays until the person who sent it deletes it for everyone, deletes their account, or everyone has left the chat.</li>
+      <li>A device that’s been signed out is forgotten after 120 days.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Deleting your account</h2>
+    <p>This removes your account, the messages you sent that are still on the server, your photos, videos and voice messages, and your history copies. We keep your username, and nothing else about you, so that nobody can sign up as you later.</p>
+    <p>Every night we make an encrypted copy of the database for disaster recovery and keep copies for up to a year. One copy is kept with a cloud storage service, locked with our own key before it leaves our server. So for up to a year, a deleted account can still be in those copies: its username, connections and sealed messages, but nothing we could read. Photos, videos and voice messages are never in the copies, so deleting one really deletes it.</p>
+  </section>
+
+  <section>
+    <h2>If someone asks us for your data</h2>
+    <p>We can only hand over what’s in the “We can see” list. We can’t unlock messages, photos, videos or voice messages for anyone, including the police or a court, because we don’t have the keys.</p>
+  </section>
+
+  <section>
+    <h2>What we don’t do</h2>
+    <ul class="plain">
+      <li>No email address or phone number to join</li>
+      <li>No ads, trackers or visitor counters</li>
+      <li>The app doesn’t contact anyone but our server</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>What you should know</h2>
+    <ul class="plain">
+      <li>deadp0et hasn’t been checked by outside security experts yet. Don’t bet your safety on it.</li>
+      <li>If you lose both your password and your recovery code, your account is gone. Nobody can reset it.</li>
+      <li>You can compare a number with a friend, in person or on a call, to check nobody is pretending to be them. Open your chat with them and tap their name.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Questions</h2>
+    <p>Email <!--email_off--><a href="mailto:hello@deadplug.digital">hello@deadplug.digital</a><!--/email_off--> with questions about this page, requests about your data, or anything you need to tell us about someone using deadp0et. To report a message, use Report in the app instead, so you can include it. We can’t see it any other way.</p>
+  </section>
+
+  <section class="how">
+    <h2>For the technically minded</h2>
+    <p>Chats use the MLS standard (RFC 9420) with the suite MLS_256_XWING_CHACHA20POLY1305_SHA512_MLDSA87. Key exchange combines post-quantum ML-KEM-768 with X25519, and signatures use post-quantum ML-DSA-87. Each account has its own signing key, which signs each of its devices, so the server can’t slip in a device of its own. Your password is stretched with Argon2id on your device. One half signs you in, and the other unlocks your account key and never leaves the device. Photos and videos are redrawn or repackaged before sending, so the place they were taken and the camera details don’t go with them.</p>
+  </section>
+</main>
+<footer><p>Last changed 14 December 2026. When this page changes, the date changes too.</p><p><a href="/">Back to deadp0et</a></p></footer>
+</body>
+</html>

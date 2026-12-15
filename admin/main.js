@@ -1,0 +1,1 @@
+import '@fontsource-variable/saira/wdth.css'; import '@fontsource-variable/hanken-grotesk'; import '../app/src/app.css'; import { mount } from 'svelte'; import Admin from './Admin.svelte'; mount(Admin, { target: document.getElementById('app') });

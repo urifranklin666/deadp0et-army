@@ -1,0 +1,60 @@
+@import '@fontsource-variable/saira/wdth.css';
+@import '@fontsource-variable/hanken-grotesk';
+:root{--black:#08090a;--slab:#0e1012;--line:#262a2e;--ink:#eceff1;--dim:#9aa2a9;--red:#ff2a1c;--resin:#8f0f12;--display:"Saira Variable",system-ui,sans-serif;--text:"Hanken Grotesk Variable",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{color:var(--ink);font:420 17px/1.6 var(--text);min-height:100vh;
+  background:linear-gradient(27deg,#0f1113 5px,transparent 5px) 0 5px/20px 20px,linear-gradient(207deg,#0f1113 5px,transparent 5px) 10px 0/20px 20px,linear-gradient(27deg,#16181b 5px,transparent 5px) 0 10px/20px 20px,linear-gradient(207deg,#16181b 5px,transparent 5px) 10px 5px/20px 20px,linear-gradient(90deg,#0b0d0e 10px,transparent 10px) 0 0/20px 20px,var(--black)}
+a{color:var(--ink);text-decoration:underline;text-underline-offset:3px;text-decoration-color:#6a727a}a:hover{text-decoration-color:var(--red)}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+h1,h2{font-family:var(--display);font-weight:600;line-height:1.05;letter-spacing:-.005em}
+b{font-weight:650}
+
+.top{padding:22px clamp(20px,5vw,56px)}
+.home{font:600 21px/1 var(--display);font-stretch:85%;text-decoration:none}
+
+main{width:min(1060px,100%);margin:0 auto;padding:0 clamp(20px,5vw,56px) 40px}
+main>section{max-width:68ch;margin-top:64px}
+main>section>p+p{margin-top:14px}
+h2{font-size:clamp(26px,3.4vw,32px);font-stretch:88%;margin-bottom:14px}
+
+/* The opening: the answer first, in one paragraph */
+.lead{margin-top:clamp(28px,7vw,72px)!important;max-width:none!important}
+h1{font-size:clamp(46px,9.5vw,104px);font-stretch:72%;line-height:.92;max-width:11ch}
+.answer{font-size:clamp(19px,2.2vw,23px);line-height:1.5;max-width:40ch;margin-top:28px;text-shadow:0 1px 14px #000}
+
+/* A real stored message: the one loud thing on the page */
+.held{margin-top:56px;max-width:760px;background:#050607;border:1px solid var(--line);border-left:3px solid var(--red);border-radius:4px 10px 10px 4px;padding:24px clamp(18px,3vw,30px);box-shadow:-14px 0 40px -18px rgba(255,42,28,.45)}
+.held figcaption{color:var(--dim);font-size:15px;margin-bottom:18px}
+.held dl{display:grid;grid-template-columns:repeat(4,auto);gap:16px 28px;justify-content:start}
+.held dl>div{display:grid;gap:3px;min-width:0}
+.held dt{font-size:13px;color:var(--dim)}
+.held dd{font-size:16px;font-weight:550}
+.held .body{grid-column:1/-1;padding-top:16px;border-top:1px solid var(--line)}
+.sealed{display:block;font:500 15px/1.55 var(--display);font-stretch:70%;letter-spacing:.06em;color:#c9372c;word-break:break-all;text-shadow:0 0 12px rgba(255,42,28,.35)}
+
+/* The two lists side by side */
+.split{max-width:none!important;display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,3vw,36px)}
+.split>div{background:rgba(14,16,18,.92);border-radius:10px;padding:clamp(22px,3vw,32px)}
+.split .cant{box-shadow:inset 0 2px 0 var(--red)}
+.split .can{box-shadow:inset 0 2px 0 #59616a}
+.split ul{list-style:none;display:grid;gap:10px;margin-bottom:20px}
+.split li{padding-left:22px;position:relative}
+.split li::before{content:"";position:absolute;left:0;top:.62em;width:10px;height:2px;background:var(--dim)}
+.split .cant li::before{background:var(--red)}
+.split p{color:var(--dim);font-size:16px}
+
+ul.plain{list-style:none;display:grid;gap:12px}
+ul.plain li{padding-left:22px;position:relative}
+ul.plain li::before{content:"";position:absolute;left:0;top:.62em;width:10px;height:2px;background:#59616a}
+
+main>section:not(.split):not(.lead){background:rgba(8,9,10,.78);border-radius:10px;padding:26px clamp(20px,3vw,30px);margin-left:calc(-1 * clamp(20px,3vw,30px))}
+.how p{color:var(--dim);font-size:16px;overflow-wrap:anywhere}
+
+footer{width:min(1060px,100%);margin:0 auto;padding:30px clamp(20px,5vw,56px) 56px;color:var(--dim);font-size:15px;display:grid;gap:8px}
+
+@media (max-width:760px){
+  .split{grid-template-columns:1fr}
+  .held dl{grid-template-columns:1fr 1fr}
+  main>section:not(.split):not(.lead){margin-left:0}
+}

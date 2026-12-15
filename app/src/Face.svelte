@@ -1,0 +1,3 @@
+<script>let { name = '', pic = null, size = 44, many = false } = $props(); const hue = $derived([...name].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7));</script>
+<span class="face t{hue % 5}" class:many style:width="{size}px" style:height="{size}px" style:font-size="{size * .42}px" aria-hidden="true">{#if pic}<img src={pic} alt="">{:else}{name.replace(/^_+/, '').slice(0, 2) || '?'}{/if}</span>
+<style>.face{flex:none;border-radius:50%;display:grid;place-items:center;font-family:var(--display);font-stretch:80%;font-weight:600;overflow:hidden;color:#dfe3e6;line-height:1}.many{border-radius:24%}img{width:100%;height:100%;object-fit:cover}.t0{background:#2a2e33}.t1{background:#4b1013}.t2{background:#363230}.t3{background:#24313a}.t4{background:#3a2226}</style>

@@ -1,0 +1,2 @@
+import { defineConfig } from 'vite'; import { svelte } from '@sveltejs/vite-plugin-svelte'; import path from 'node:path';
+export default defineConfig({ root: import.meta.dirname, publicDir: false, plugins: [svelte()], resolve: { alias: { core: path.resolve(import.meta.dirname, '../core') } }, build: { outDir: '../dist-admin', emptyOutDir: true, target: 'es2022', assetsInlineLimit: 0, modulePreload: { polyfill: false } } });

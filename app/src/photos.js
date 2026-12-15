@@ -1,0 +1,3 @@
+const shelf = { photo: new Map(), video: new Map() }, most = { photo: 60, video: 5 };            // opened files, newest first, in memory only
+export function photos(id, get, kind = 'photo') { const kept = shelf[kind]; if (!kept.has(id)) { const p = get().then((b) => URL.createObjectURL(b)); p.catch(() => kept.delete(id)); kept.set(id, p); if (kept.size > most[kind]) { const [old, u] = kept.entries().next().value; kept.delete(old); u.then((x) => setTimeout(() => URL.revokeObjectURL(x), 60_000)).catch(() => {}); } } return kept.get(id); }
+export function forget() { for (const kept of Object.values(shelf)) { for (const u of kept.values()) u.then((x) => URL.revokeObjectURL(x)).catch(() => {}); kept.clear(); } }

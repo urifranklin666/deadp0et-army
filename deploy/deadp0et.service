@@ -1,0 +1,40 @@
+[Unit]
+Description=deadp0et messenger (sealed messages only)
+After=network-online.target postgresql.service
+Wants=network-online.target
+OnFailure=discord-failure-notify@%n.service
+
+[Service]
+User=deadp0et
+WorkingDirectory=/opt/deadp0et
+ExecStart=/usr/bin/node /opt/deadp0et/server/server.mjs
+EnvironmentFile=/etc/deadp0et.env
+Environment=NODE_ENV=production NODE_NO_WARNINGS=1 PORT=8804 MEDIA_DIR=/srv/deadp0et-media UV_THREADPOOL_SIZE=8
+Restart=always
+RestartSec=3
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+PrivateDevices=true
+ProtectSystem=strict
+ProtectHome=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+CapabilityBoundingSet=
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+ReadWritePaths=/srv/deadp0et-media
+MemoryMax=2G
+TasksMax=256
+SystemCallFilter=@system-service
+SystemCallArchitectures=native
+RestrictNamespaces=yes
+LockPersonality=yes
+RestrictRealtime=yes
+RestrictSUIDSGID=yes
+ProtectClock=yes
+ProtectHostname=yes
+ProtectKernelLogs=yes
+
+[Install]
+WantedBy=multi-user.target
